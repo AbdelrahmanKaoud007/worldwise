@@ -1,0 +1,30 @@
+.countryList {
+  width: 100%;
+  height: 65vh;
+  list-style: none;
+  overflow-y: scroll;
+  overflow-x: hidden;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: start;
+  gap: 1.6rem;
+}
+
+
+.countryList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.countryList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.countryList::-webkit-scrollbar-thumb {
+  background: var(--color-dark--2);
+  border-radius: 3px;
+}
+
+.countryList::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand--2);
+}
